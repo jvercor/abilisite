@@ -189,7 +189,8 @@ content already exists.
 
 **8. Services or products**
 - Services, products, or both?
-- For each: name, description (1–3 sentences), key benefits (up to 5), CTA
+- For each: name, description (1–3 sentences), key benefits (up to 5), CTA,
+  and price if the client wants to show it
 - Which is the flagship?
 
 **9. Images and assets**
@@ -222,6 +223,9 @@ project, just drop your file in there."
 **10. Contact information**
 - Primary email
 - Primary phone
+- WhatsApp number (if used)
+- Booking link (if any)
+- Social networks: full profile URL of each
 - Physical address (and whether to show it)
 - Serves in person, online, or both
 - Preferred contact method
@@ -362,6 +366,7 @@ Generate `website-brief.md` using the template below and save it at the root.
 - **Description**: [client value]
 - **Key benefits**: [client value]
 - **CTA**: [client value]
+- **Price**: [exactly as the client wrote it, or "do not show"]
 - **Image**: [filename and path, or "placeholder", or "none"]
 - **Flagship**: yes / no
 
@@ -379,6 +384,9 @@ Generate `website-brief.md` using the template below and save it at the root.
 ## Contact
 - **Email**: [client value]
 - **Phone**: [client value]
+- **WhatsApp**: [number with country code, or "none"]
+- **Booking link**: [URL or "none"]
+- **Social networks**: [network: full profile URL, or "none"]
 - **Address**: [client value or "not provided"]
 - **Show address on website**: yes / no
 - **Serves**: in person / online / both

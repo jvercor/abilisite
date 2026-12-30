@@ -305,6 +305,7 @@ order they should appear on the page.
    - Short description (1 to 3 sentences)
    - Key benefits or features (up to 5)
    - Any specific CTA for this service
+   - Price, if the client wants to show it
 3. Which service is the flagship or most important?
 
 ---
@@ -362,10 +363,13 @@ their assigned folder paths.
 
 1. Primary contact email.
 2. Primary contact phone number.
-3. Physical address — and whether to show it on the website.
-4. Serves customers in person, online, or both.
-5. Preferred contact method to highlight.
-6. Business hours (if relevant).
+3. WhatsApp number, if they use it.
+4. Booking link, if they have one.
+5. Social networks: the full profile URL of each.
+6. Physical address — and whether to show it on the website.
+7. Serves customers in person, online, or both.
+8. Preferred contact method to highlight.
+9. Business hours (if relevant).
 
 ---
 
@@ -489,6 +493,7 @@ Then generate `website-brief.md` using the structure below.
 - **Description**: ...
 - **Key benefits**: ...
 - **CTA**: ...
+- **Price**: [exactly as the client wrote it, or "do not show"]
 - **Image**: [filename and path, or "placeholder", or "none"]
 - **Flagship**: yes / no
 
@@ -506,6 +511,9 @@ Then generate `website-brief.md` using the structure below.
 ## Contact
 - **Email**: ...
 - **Phone**: ...
+- **WhatsApp**: [number with country code, or "none"]
+- **Booking link**: [URL or "none"]
+- **Social networks**: [network: full profile URL, or "none"]
 - **Address**: ...
 - **Show address on website**: yes / no
 - **Serves**: in person / online / both
