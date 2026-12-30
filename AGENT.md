@@ -97,6 +97,8 @@ the entire site map and how templates are applied.
 - Existing domain name (if any)
 - Reference website URL (if any)
 - Confirm keywords are in the language customers search in
+- Agree on one primary keyword for the home page. Each service gets its own
+  in Topic 8, so that pages do not compete with each other
 
 **5. Branding and design**
 - Brand colors? If yes: hex codes. If no: mood for colors.
@@ -191,6 +193,9 @@ content already exists.
 - Services, products, or both?
 - For each: name, description (1–3 sentences), key benefits (up to 5), CTA,
   and price if the client wants to show it
+- If multi-page: one keyword per service, different from the home page's
+  and from each other. Suggest it from the service name, the location, and
+  the Topic 4 answers
 - Which is the flagship?
 
 **9. Images and assets**
@@ -314,7 +319,7 @@ Generate `website-brief.md` using the template below and save it at the root.
 - **CTA pattern selected**: [from home page template CTA patterns table]
 
 ## SEO
-- **Primary keyword**: [client value]
+- **Primary keyword (home page)**: [client value]
 - **Secondary keywords**: [client values]
 - **Location**: [client value]
 - **Domain**: [client value or "not yet defined"]
@@ -363,6 +368,8 @@ Generate `website-brief.md` using the template below and save it at the root.
 [Repeat for each]
 
 ### [Service name]
+- **Keyword**: [this service page's own primary keyword, or "none" if
+  one-page]
 - **Description**: [client value]
 - **Key benefits**: [client value]
 - **CTA**: [client value]

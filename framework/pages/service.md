@@ -8,7 +8,7 @@ This document defines the structure, content rules and SEO requirements for serv
 ## Structure A — Page for one service
 
 #### 1. Hero
-- One H1 containing the service name as customers search for it, plus the location if there is one. Example: "Garden Design in Denver"
+- One H1 containing the service's own keyword from the brief, plus the location if there is one. Example: "Garden Design in Denver"
 - A subtitle of 15 to 30 words stating the result for the customer
 - One CTA button matching the visitor action in the brief
 
@@ -43,7 +43,7 @@ This document defines the structure, content rules and SEO requirements for serv
 
 ## Structure B — One page for all services
 
-1. Hero: H1 with the main service category and location, a subtitle and a CTA button
+1. Hero: H1 saying what the page is, with the business name, a subtitle and a CTA button. This page has no primary keyword, so do not reuse Home's
 2. One block per service, most important first. Each has an `id`, an H2, a description of 2 to 4 sentences, its benefits, and its price if shown
 3. How it works, only if the process is the same for every service
 4. Closing CTA
@@ -62,8 +62,8 @@ The blocks must not all share the same layout. See Layout rhythm in the Creative
 
 ## SEO Checklist for Service Pages
 
-- [ ] Exactly one H1, containing the service name (Structures A and B)
-- [ ] Title of 50 to 60 characters: service, location, business name
+- [ ] Exactly one H1 (Structures A and B), containing the service's own keyword in Structure A
+- [ ] Title of 50 to 60 characters: the service's keyword (Structure A) or what the page is (Structure B), location, business name
 - [ ] Description of 150 to 160 characters stating the main benefit
 - [ ] File name is the service slug, such as `garden-design.html`. Structure B uses `services.html`
 - [ ] Links to the Contact page and to at least one other page

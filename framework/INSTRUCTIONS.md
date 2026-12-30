@@ -150,9 +150,11 @@ Do not ask the client about things the guidelines already define.
 Before delivering your output, verify every item on this list:
 
 **SEO**
-- [ ] `<title>` is 50–60 characters and includes the primary keyword
+- [ ] `<title>` is 50–60 characters and includes the page's own primary
+  keyword, if it has one (see SEO guidelines, One Keyword per Page)
 - [ ] Meta description is 150–160 characters
-- [ ] H1 is present, unique, and includes the primary keyword
+- [ ] H1 is present, unique, and includes the page's own primary keyword,
+  if it has one
 - [ ] All images have alt text
 - [ ] Canonical tag is present
 - [ ] Open Graph tags are present

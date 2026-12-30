@@ -141,6 +141,8 @@ templates as section guides rather than separate files.
 2. What cities, regions, or countries does the business serve?
 3. Does the business have an existing domain name? If yes, what is it?
 4. Is there an existing website to use as a reference? If yes, what is the URL?
+5. Which one of the keywords fits the home page best? Suggest one. Each service
+   gets its own in Topic 8, so that pages do not compete with each other.
 
 ---
 
@@ -306,6 +308,9 @@ order they should appear on the page.
    - Key benefits or features (up to 5)
    - Any specific CTA for this service
    - Price, if the client wants to show it
+   - If multi-page: its own keyword, different from the home page's and from
+     the other services'. Suggest it from the service name, the location, and
+     the Topic 4 answers
 3. Which service is the flagship or most important?
 
 ---
@@ -439,7 +444,7 @@ Then generate `website-brief.md` using the structure below.
 - **CTA pattern selected**: [from home page template CTA patterns table]
 
 ## SEO
-- **Primary keyword**: ...
+- **Primary keyword (home page)**: ...
 - **Secondary keywords**: ...
 - **Location**: ...
 - **Domain**: ...
@@ -490,6 +495,7 @@ Then generate `website-brief.md` using the structure below.
 [Repeat for each service]
 
 ### [Service name]
+- **Keyword**: [this service page's own primary keyword, or "none" if one-page]
 - **Description**: ...
 - **Key benefits**: ...
 - **CTA**: ...

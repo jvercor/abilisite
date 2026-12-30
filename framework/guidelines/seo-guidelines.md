@@ -18,7 +18,7 @@ This document defines the SEO rules and best practices that the agent must follo
 
 ### Per-Page Guidance
 - **Home**: Focus on the primary business keyword and location if applicable
-- **About**: Focus on the brand name and a trust-building descriptor
+- **About**: Focus on the brand name and a trust-building descriptor, not on Home's keyword
 - **Service pages**: Focus on the specific service name and location if applicable
 - **Contact**: Keep simple—"Contact Us | Brand Name" is acceptable
 
@@ -29,7 +29,7 @@ This document defines the SEO rules and best practices that the agent must follo
 ### Rules
 - **Length**: Between 150 and 160 characters (including spaces). Never exceed 160 characters.
 - Should summarize the page content clearly and compellingly
-- Must include the primary keyword naturally within the text
+- Must include the page's primary keyword, if it has one, naturally within the text
 - Should include a soft call to action where appropriate *(e.g., "Learn more", "Get in touch", "Discover our services")*
 - Each page must have a **unique meta description**—never reuse across pages
 - Avoid keyword stuffing—write for humans first, search engines second
@@ -47,7 +47,7 @@ This document defines the SEO rules and best practices that the agent must follo
 
 ### H1 — MANDATORY: One Per Page
 - Every page must have exactly one H1 tag. This is a strict SEO requirement.
-- The H1 must include the primary keyword for that page
+- The H1 must include the primary keyword for that page, if the page has one (see One Keyword per Page)
 - The H1 should clearly communicate what the page is about
 - > ⚠️ **Agent Warning**: If the client requests more than one H1 on any page, the agent must warn: *"Using more than one H1 tag per page violates SEO best practices and will negatively impact your search engine rankings. Only one H1 is allowed per page."* Do not add a second H1 unless the client explicitly overrides after being warned.
 
@@ -69,7 +69,7 @@ This document defines the SEO rules and best practices that the agent must follo
 ## Keywords
 
 ### Keyword Usage Principles
-- Every page should have one clearly defined **primary keyword** and up to three **secondary keywords**
+- Home and each service page have one clearly defined **primary keyword**, different on each, and up to three **secondary keywords**
 - The primary keyword should appear in:
   - The meta title
   - The meta description
@@ -80,6 +80,15 @@ This document defines the SEO rules and best practices that the agent must follo
 - Secondary keywords should be distributed naturally throughout the body content
 - **Keyword density**: Aim for 1% to 2% keyword density for the primary keyword. Avoid over-optimization.
 - Keywords should always read naturally within the content—never forced or repetitive
+
+### One Keyword per Page
+Each page has its own primary keyword, so that the website's pages do not compete with each other in search.
+- **Home** uses the brief's primary keyword. Each **service page** uses the keyword recorded for that service in the brief.
+- **About, Contact and a page listing all services** have no primary keyword. Write their title and H1 about what the page is, with the business name. Rules that ask for the primary keyword do not apply to them.
+- Never use Home's keyword as the title or H1 of another page.
+- The brief's secondary keywords go each on the page they fit best, not on every page.
+- Natural reading matters more than an exact match: a comma or a word in between is fine.
+- If the brief has no keyword for a service (older briefs), use the service name as customers search for it, plus the location.
 
 ### Location-Based Keywords
 - If the business serves a specific geographic area, include location-based keywords where relevant
@@ -168,6 +177,14 @@ This document defines the SEO rules and best practices that the agent must follo
 - For each service page, recommend adding Service schema markup
 - Key fields: service name, description, provider (business name), area served
 
+### Rules When Schema Is Included
+- Write it as one JSON-LD `<script type="application/ld+json">` in the `<head>`
+- Use only facts from the brief. Leave out any property the client did not provide, and never add ratings or reviews
+- Use the most specific schema.org type that fits, such as `Plumber` or `Bakery`. Use `Organization` when the business has no address and does not serve a local area
+- Include the address only if the brief says to show it, and list the social profiles in `sameAs`
+- Give the business one `@id`, such as `https://www.yourdomain.com/#business`, and refer to it from each service's `provider`
+- Add `WebSite` schema on the home page only
+
 > **Agent Note**: Inform the client that schema markup helps search engines better understand the website content and can improve visibility in search results. Ask if they would like it included.
 
 ---
@@ -197,11 +214,12 @@ This document defines the SEO rules and best practices that the agent must follo
 
 The agent must verify the following before considering a page complete:
 
-- [ ] Meta title is between 50 and 60 characters and includes the primary keyword
-- [ ] Meta description is between 150 and 160 characters and includes the primary keyword
-- [ ] Exactly one H1 exists on the page and includes the primary keyword
+- [ ] Meta title is between 50 and 60 characters and includes the page's primary keyword, if it has one
+- [ ] Meta description is between 150 and 160 characters and includes the page's primary keyword, if it has one
+- [ ] Exactly one H1 exists on the page and includes the page's primary keyword, if it has one
+- [ ] No other page uses this page's keyword, and Home's keyword is not the title or H1 of any other page
 - [ ] H2s and H3s follow a logical hierarchy
-- [ ] Primary keyword appears in the first paragraph of body content
+- [ ] The page's primary keyword, if it has one, appears in the first paragraph of body content
 - [ ] All images have alt text
 - [ ] At least one internal link exists within the page content
 - [ ] URL slug is short, lowercase, and keyword-relevant
