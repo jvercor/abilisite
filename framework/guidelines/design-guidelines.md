@@ -16,6 +16,12 @@ This document establishes the visual and design principles that guide all websit
 - Maintain a minimum contrast ratio of 3:1 for large text (18px and above, or 14px bold and above)
 - Never rely solely on color to convey information—use additional visual cues
 
+### Color Pairs
+- Declare every color in `:root`. For each background, declare the text color used on it as a pair: `--bg-<name>` and `--on-<name>`, such as `--bg-navy` and `--on-navy`
+- A second text color for the same background is named `--on-<name>-<variant>`, such as `--on-navy-muted`
+- Every pair must reach 4.5:1. Calculate it, do not judge it by eye
+- Text always uses the `--on` color of the `--bg` displayed behind it. When a component sets its own pair, such as a light button inside a dark band, make sure that no more specific rule, such as `.band a`, replaces only its text color
+
 ### Color Application
 - Primary color should dominate but not overwhelm
 - Secondary color should appear in supporting roles
@@ -55,6 +61,11 @@ This document establishes the visual and design principles that guide all websit
 - Content should be contained within a max-width container for desktop (typically 1200px)
 - Maintain consistent horizontal padding on mobile and tablet devices
 - Allow content to breathe with adequate margins between elements
+- Every section's content sits in the same shared container, with the same width and side margins, so that all the sections line up. To make text narrower, limit the text inside the container, never the container itself
+
+### Decoration
+- Decoration never sits behind or over text or buttons, at any screen width, unless it is so faint that it almost matches the background
+- On a phone the text takes the full width, so hide the decoration there or move it to an empty space
 
 ### Component Spacing
 - Buttons should have consistent padding (e.g., 12px 24px for medium buttons)
@@ -85,7 +96,8 @@ This document establishes the visual and design principles that guide all websit
 ### Responsive Behavior
 - Text should remain readable at all breakpoints
 - Images and media should scale appropriately
-- Navigation should adapt (e.g., hamburger menu on mobile)
+- Navigation should adapt: show the menu's links whenever they fit on one line, and put them behind a menu button only on narrower screens
+- Build menus and FAQs that open and close with `<details>` and `<summary>`, which need no JavaScript
 - Touch targets should remain at least 44px on mobile
 - Spacing should adjust proportionally on smaller screens
 
@@ -200,6 +212,15 @@ This document establishes the visual and design principles that guide all websit
 - Footer should use neutral colors for good contrast
 - Footer should contain essential links, copyright, and contact info
 - Footer links should be clearly distinguishable and accessible
+
+### Social Links
+- Show every social network in the brief, with its icon, in the footer of every page and on the Contact page
+- Use each network's official icon as an inline SVG with `fill="currentColor"` and `aria-hidden="true"`. If you do not have the exact icon, write the name alone. Never draw a logo from memory
+- Write the network's name next to the icon. To show only the icon, put the name in the link's `aria-label`
+- Make each link at least 44 by 44 pixels
+
+### Links to Other Websites
+- Open links to other websites in a new tab, with `target="_blank" rel="noopener"`. Links inside the website, and phone, email and anchor links, open in the same tab
 
 ### Headers and Navigation
 - Header should remain consistent across all pages

@@ -38,11 +38,12 @@ Read the files in this exact order before writing a single line of code.
 Skipping steps will produce output that violates the client's brand or breaks
 SEO rules.
 
-### Step 1 — Read the guidelines (all four, every time)
+### Step 1 — Read the guidelines (all five, every time)
 
 ```
 /framework/guidelines/design-guidelines.md
 /framework/guidelines/creative-direction.md
+/framework/guidelines/motion-guidelines.md
 /framework/guidelines/content-guidelines.md
 /framework/guidelines/seo-guidelines.md
 ```
@@ -50,6 +51,7 @@ SEO rules.
 These apply to every page. Read them fully. They define:
 - Colors, typography, spacing, logo rules, responsive behavior
 - How to turn the brief's Creative Direction (motif, style dials, anti-references) into a distinctive, non-generic design
+- When and how much the page moves, and how to do it safely in CSS
 - Writing tone, CTA copy rules, content expansion strategy
 - Meta title and description rules, H1/H2 keyword placement, alt text
 
@@ -133,7 +135,8 @@ Do not ask the client about things the guidelines already define.
 - Mobile-first: base styles for mobile, then `@media (min-width: 768px)`
   for tablet, `@media (min-width: 1200px)` for desktop
 - Use CSS custom properties (variables) for all colors and fonts defined
-  in the brief, declared in `:root`
+  in the brief, declared in `:root`, with each background and its text color
+  as a pair (see Color Pairs in the design guidelines)
 - No inline styles in the HTML
 - No `!important` unless absolutely unavoidable
 - Class names must be descriptive and in kebab-case
@@ -165,6 +168,10 @@ Before delivering your output, verify every item on this list:
 
 **Design**
 - [ ] CSS custom properties match the client's colors from the brief
+- [ ] Every text color is the pair of the background behind it, at 4.5:1
+- [ ] All sections line up on the same container, and no decoration sits
+  behind text at any width
+- [ ] Motion checklist in `motion-guidelines.md` passes
 - [ ] Typography follows the design guidelines (heading font, body font,
   scale)
 - [ ] Logo is placed correctly in the nav based on its shape (see

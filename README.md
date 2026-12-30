@@ -96,6 +96,7 @@ git pull origin main
 │   ├── guidelines/
 │   │   ├── design-guidelines.md
 │   │   ├── creative-direction.md
+│   │   ├── motion-guidelines.md
 │   │   ├── content-guidelines.md
 │   │   └── seo-guidelines.md
 │   └── pages/

@@ -234,6 +234,11 @@ Questions (one at a time):
    > "In the first five seconds, what should a visitor feel or remember?
    > Describe it in a few words or one image."
 
+8. **Movement.**
+   > "Should the website have some movement, such as sections that appear softly
+   > as you scroll, or stay still?"
+   Accept yes, no, or let the agent decide.
+
 **Synthesis and playback (required before closing this topic).** Do not
 simply store the answers. Combine them into a creative concept and read it
 back to the client in the session language:
@@ -495,6 +500,7 @@ Then generate `website-brief.md` using the structure below.
 - **Imagery style**: [photography / illustration / graphic / type-led]
 - **Image mood**: ...
 - **First impression**: ...
+- **Movement**: yes / no / agent decides
 - **Design principles**:
   1. ...
   2. ...

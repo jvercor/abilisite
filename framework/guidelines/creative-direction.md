@@ -52,7 +52,7 @@ Use the motif in **at least three different roles** on every page. Pick from:
 |---|---|
 | Section dividers | Wave, arch, zigzag or notch edge via `clip-path` or an SVG divider instead of a straight line |
 | Image frames | The motif drawn around or behind a photo. Never cut the photo itself into the shape (see Cropping in the design guidelines) |
-| Hero background | Oversized, low-contrast motif shapes behind or cropping into the headline |
+| Hero background | Oversized motif shapes beside the headline, or behind it only when almost as faint as the background |
 | Bullets and icons | Motif used as list markers, service icons or step numbers |
 | Cards and buttons | Corner treatment, notch, or border style derived from the motif |
 | Backgrounds | Repeating pattern at 4–8% opacity on one or two sections |

@@ -33,6 +33,7 @@ Read these files silently before saying anything to the user:
 ```
 framework/guidelines/design-guidelines.md
 framework/guidelines/creative-direction.md
+framework/guidelines/motion-guidelines.md
 framework/guidelines/content-guidelines.md
 framework/guidelines/seo-guidelines.md
 framework/pages/home.md
@@ -146,6 +147,9 @@ structured exercise).
    bright and airy, dark and moody?
 7. **First impression**: "In the first five seconds, what should a visitor
    feel or remember?"
+8. **Movement**: "Should the website have some movement, such as sections that
+   appear softly as you scroll, or stay still?" Yes, no, or let the agent
+   decide.
 
 **Synthesis and playback (required).** Do not just store the answers. Combine
 them into a creative concept and read it back in the session language:
@@ -366,6 +370,7 @@ Generate `website-brief.md` using the template below and save it at the root.
 - **Imagery style**: [photography / illustration / graphic / type-led]
 - **Image mood**: [client value]
 - **First impression**: [client value]
+- **Movement**: yes / no / agent decides
 - **Design principles**:
   1. [short rule]
   2. [short rule]
@@ -463,10 +468,11 @@ Use this mode when `website-brief.md` exists and the user asks you to build.
 1. framework/INSTRUCTIONS.md
 2. framework/guidelines/design-guidelines.md
 3. framework/guidelines/creative-direction.md
-4. framework/guidelines/content-guidelines.md
-5. framework/guidelines/seo-guidelines.md
-6. framework/pages/[relevant template]
-7. website-brief.md
+4. framework/guidelines/motion-guidelines.md
+5. framework/guidelines/content-guidelines.md
+6. framework/guidelines/seo-guidelines.md
+7. framework/pages/[relevant template]
+8. website-brief.md
 ```
 
 ### What to output
