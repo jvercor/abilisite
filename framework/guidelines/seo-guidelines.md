@@ -133,7 +133,7 @@ Each page has its own primary keyword, so that the website's pages do not compet
 ### Image Size and Performance
 - Images should be compressed and optimized for web before use
 - Large unoptimized images negatively impact page speed, which is a ranking factor
-- Recommend WebP format for best performance where supported
+- Use WebP for photos, with smaller copies for phones. See Image Optimization and Image Markup in the Design Guidelines
 
 ---
 

@@ -214,7 +214,23 @@ Go through each type one at a time:
   person. → `assets/images/team/`
 - **Brand assets** — only if a motif file, pattern, texture, or reference
   images came up in Topic 6 → `assets/images/brand/`
+- **About photo** — exists? If yes: filename → `assets/images/team/`
+- **Favicon** — only if they already have one → `assets/images/favicon/`.
+  Otherwise the build agent makes it
 - **Any other images** the client wants to include
+
+Tell the client what works best before they choose each photo. If a photo is far
+from it, say what may happen ("this photo is vertical, so its top or bottom may
+be cut off") and let them decide. Never refuse a photo.
+
+| Image | What works best |
+|---|---|
+| Hero | Horizontal, 2000 × 1333 px or larger, with space around the subject |
+| About | Vertical or square, 1000 × 1250 px or larger, with the whole head in the photo |
+| Service | Horizontal, 1200 × 900 px or larger, showing the work or the result |
+| Team | Square, 800 × 800 px or larger, face near the center, similar photos for everyone |
+| Gallery | Any shape, 1200 px or more on the long side |
+| Logo | SVG, or PNG with a transparent background, 512 px or more on the long side |
 
 **Rule:** Never assume or invent image paths. If an image is needed and the
 client hasn't confirmed it exists, always ask. Never use placeholder image
@@ -385,6 +401,8 @@ Generate `website-brief.md` using the template below and save it at the root.
 - **Gallery**: assets/images/gallery/ — [count] images: [filenames]
 - **Team photos**:
   - [Name, Role]: assets/images/team/[filename]
+- **About photo**: assets/images/team/[filename] or "none"
+- **Favicon**: assets/images/favicon/[filename] or "make from logo or initial"
 - **Brand assets**: assets/images/brand/[filename] — [motif, pattern, texture, or reference image]
 - **Other**: [any additional]
 
@@ -490,8 +508,9 @@ section, ask the client for the signature shape or object before building.
 ### Image handling
 
 All image paths must match exactly what is listed in the brief's Assets
-section. Do not invent paths. Do not use placeholder image services unless
-the brief says so.
+section, or be an optimized copy you made of one of those files. Do not invent
+paths. Do not use placeholder image services unless the brief says so. Follow
+**Images and Media** in the design guidelines for sizes, markup and cropping.
 
 If an image is listed as "placeholder" in the brief, output an HTML comment
 and a CSS-styled placeholder div with the correct dimensions for that context:

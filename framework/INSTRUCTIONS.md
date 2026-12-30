@@ -118,12 +118,14 @@ Do not ask the client about things the guidelines already define.
   - `<link rel="canonical">` — use the domain from the brief
   - Open Graph tags: `og:title`, `og:description`, `og:url`, `og:type`
   - `<link rel="stylesheet" href="[page-name].css">`
+  - `<link rel="icon">` — see Favicon in the design guidelines
   - Every script listed in the brief's **Tracking & Marketing Scripts**
     section (Google Analytics, Hotjar, additional scripts) in the
     placement the brief specifies. Include them on every page and keep them
     when modifying an existing page.
 - One `<h1>` per page — no exceptions
-- All images must have descriptive `alt` attributes
+- All images must have descriptive `alt` attributes, and their real `width`
+  and `height`
 - All internal links must use descriptive anchor text — never "click here"
 - Logo in the nav must link to the home page
 
@@ -168,6 +170,13 @@ Before delivering your output, verify every item on this list:
 - [ ] Logo is placed correctly in the nav based on its shape (see
   design guidelines logo section)
 - [ ] Logo links to the home page
+- [ ] Every page links to the same favicon
+- [ ] Every image has its real `width` and `height`, and every file in
+  `srcset` exists
+- [ ] The hero image has `fetchpriority="high"`, and images further down have
+  `loading="lazy"`
+- [ ] Every cropped photo keeps its subject in view at 375px, 768px, and
+  1200px
 - [ ] Layout is mobile-first and tested at 375px, 768px, and 1200px
 - [ ] Creative direction quality gate in `creative-direction.md` passes
   (motif in 3+ roles, style dials in `:root`, varied layout rhythm, one

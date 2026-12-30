@@ -111,6 +111,11 @@ This document establishes the visual and design principles that guide all websit
 - Never place text, buttons, or other elements too close to the logo
 - Logo should be left-aligned or centered in the navigation depending on the overall layout style
 
+### Favicon
+- Every page links to the same favicon, saved in `assets/images/favicon/`
+- Use the icon version of the logo, or the logo itself if its long side is at most 1.5 times its short side. A longer logo cannot be read at 16 pixels
+- Otherwise, make an SVG with the first letter of the business name on the brand's most vivid background color, in the text color paired with it
+
 ### Logo Linking
 - The logo in the navigation must always link back to the home page
 - Use an appropriate `alt` attribute on the logo image describing the company name and logo, e.g., `alt="Company Name logo"`
@@ -128,9 +133,36 @@ This document establishes the visual and design principles that guide all websit
 - Alt text should be descriptive, concise (under 125 characters), and meaningful—never leave it empty unless the image is purely decorative, in which case use `alt=""`
 
 ### Image Optimization
-- Images should be optimized for web (compressed, appropriate format)
-- Use responsive images with appropriate sizes for different breakpoints
+- Images should be optimized for web: WebP, at most 2000px on the long side, with location data removed. Keep the logo as SVG or PNG
+- Give each photo smaller WebP copies, 320, 750, 1200 and 1600px wide, only those smaller than the photo itself. Name them after it: `hero-750.webp`
+- If you can run commands and an image tool is already installed (such as ImageMagick or `cwebp`), offer to make the optimized files. Keep the client's originals. Otherwise, use the files as they are and tell the client which ones are too large
+- Only list files that exist in `srcset`. Never write the name of a copy that has not been made
 - Maintain aspect ratio consistency within sections
+
+### Image Markup
+- Show photos with `<img>`, not as CSS backgrounds, also when a photo fills a section behind text. A CSS background has no alt text and no smaller copies
+- Write the file's real size in pixels in `width` and `height`, so that the page does not jump while it loads. Read it from the file, never guess it
+- When there are copies, write `srcset` and `sizes`. `sizes` says how wide the image is shown at each screen width
+- The main image of the hero has `fetchpriority="high"` and is never lazy. Images further down have `loading="lazy"`
+
+```html
+<img src="assets/images/hero/hero.webp"
+     srcset="assets/images/hero/hero-750.webp 750w, assets/images/hero/hero-1200.webp 1200w, assets/images/hero/hero.webp 2000w"
+     sizes="(min-width: 768px) 560px, 100vw"
+     width="2000" height="1333" fetchpriority="high" alt="...">
+```
+
+### Cropping
+- Give each photo a place close to its own shape, so that little is cropped
+- Crop only with `object-fit: cover`, and set `object-position` so that the subject stays in view at every screen width. Look at the photo to find it. For people, the head must never be cut. If you cannot view images, say so and ask the client where the subject is
+- The same photo can need a different crop on each page: the person under About, the work under a service
+- Never crop or stretch a logo
+- Never show an image larger than its real size
+- Never cut a photo into a decorative shape, such as a drop, a blob or a polygon: it hides what the photo shows. Rounded corners are fine, and so is a circle for a portrait
+
+### Text Over a Photo
+- Place the `<img>` behind the text, and a solid or semi-transparent color layer between them, strong enough to read the text over the lightest and darkest parts of the photo
+- Give the section a `background-color` close to that layer, so that the text is readable before the photo loads
 
 ### Image Sizing
 - Hero images should span full width on mobile, constrained width on desktop

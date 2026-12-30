@@ -351,8 +351,28 @@ Work through each asset type one at a time:
    texture, or reference images in Topic 6. Filenames, save to
    `assets/images/brand/`.
 
-7. **Any other images** — "Are there any other images you want on the website
+7. **About photo** — "Do you have a photo of yourself, the team, or the place
+   for the About page?" Save to `assets/images/team/`.
+
+8. **Favicon** — only if they already have one. Save to
+   `assets/images/favicon/`. Otherwise the build agent makes it from the logo
+   or the first letter of the name.
+
+9. **Any other images** — "Are there any other images you want on the website
    that we haven't covered?"
+
+Tell the client what works best before they choose each photo. If a photo is far
+from it, say what may happen ("this photo is vertical, so its top or bottom may
+be cut off") and let them decide. Never refuse a photo.
+
+| Image | What works best |
+|---|---|
+| Hero | Horizontal, 2000 × 1333 px or larger, with space around the subject |
+| About | Vertical or square, 1000 × 1250 px or larger, with the whole head in the photo |
+| Service | Horizontal, 1200 × 900 px or larger, showing the work or the result |
+| Team | Square, 800 × 800 px or larger, face near the center, similar photos for everyone |
+| Gallery | Any shape, 1200 px or more on the long side |
+| Logo | SVG, or PNG with a transparent background, 512 px or more on the long side |
 
 **Rule for missing images:** Never assume or invent image paths. If an image
 is needed for a section and the client has not confirmed it exists, always ask
@@ -511,6 +531,8 @@ Then generate `website-brief.md` using the structure below.
 - **Gallery**: assets/images/gallery/[filenames] — [count] images
 - **Team photos**:
   - [Name, Role]: assets/images/team/[filename]
+- **About photo**: assets/images/team/[filename] or "none"
+- **Favicon**: assets/images/favicon/[filename] or "make from logo or initial"
 - **Brand assets**: assets/images/brand/[filename] — [motif, pattern, texture, or reference image]
 - **Other**: [any additional assets]
 

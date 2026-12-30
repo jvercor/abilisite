@@ -26,7 +26,7 @@ The brief contains a one-sentence **Creative concept** and 3 **design
 principles**. Before writing any code, write a short comment at the top of the
 CSS file stating how the concept shows up in each of these decisions:
 
-1. Shape language (corners, dividers, image masks)
+1. Shape language (corners, dividers, image frames)
 2. Signature motif (where it appears — see section 2)
 3. Typography treatment (weight, case, scale contrast)
 4. Spacing and density
@@ -51,7 +51,7 @@ Use the motif in **at least three different roles** on every page. Pick from:
 | Role | Examples |
 |---|---|
 | Section dividers | Wave, arch, zigzag or notch edge via `clip-path` or an SVG divider instead of a straight line |
-| Image masks / frames | Photos cropped to the motif shape using `clip-path` or `border-radius` |
+| Image frames | The motif drawn around or behind a photo. Never cut the photo itself into the shape (see Cropping in the design guidelines) |
 | Hero background | Oversized, low-contrast motif shapes behind or cropping into the headline |
 | Bullets and icons | Motif used as list markers, service icons or step numbers |
 | Cards and buttons | Corner treatment, notch, or border style derived from the motif |
@@ -92,7 +92,7 @@ across the whole page.
 | Mood | **Playful**: rounded shapes, tilted elements, bold accent color, friendly microcopy, bouncy hover transitions | **Serious**: restrained palette, straight edges, small corner radii, calm transitions |
 | Richness | **Minimal**: few elements, lots of whitespace, one accent, type-led sections | **Rich**: layered backgrounds, textures, overlapping elements, more imagery |
 | Temperature | **Warm**: off-white or cream backgrounds, warm neutrals, soft shadows | **Cool**: pure or blue-grey neutrals, crisp borders, sharper shadows |
-| Form | **Organic**: curves, blobs, irregular masks, flowing dividers | **Geometric**: grids, straight lines, hard angles, repeating shapes |
+| Form | **Organic**: curves, blobs, irregular background shapes, flowing dividers | **Geometric**: grids, straight lines, hard angles, repeating shapes |
 
 Express each dial in at least one visible, global decision (corner radius
 tokens, divider style, heading font weight, background neutral, shadow style).
@@ -122,8 +122,8 @@ across consecutive sections.
 - Heading scale contrast should be visible: the hero H1 should be clearly
   larger than a default `2rem`, with deliberate line breaks and weight.
 - Service cards must differ from the generic icon + title + text pattern when
-  the brief's imagery style or motif offers an alternative (motif-shaped image
-  masks, numbered blocks, large type labels).
+  the brief's imagery style or motif offers an alternative (motif frames around
+  images, numbered blocks, large type labels).
 
 ---
 
@@ -132,7 +132,7 @@ across consecutive sections.
 Follow the brief's **Imagery style** (photography, illustration, graphic or
 type-led) and **Image mood**.
 
-- Photography: apply one consistent treatment (aspect ratio, crop, mask, or
+- Photography: apply one consistent treatment (aspect ratio, crop, frame, or
   duotone via CSS) so images from different sources feel unified.
 - Illustration or graphic: build from the palette and motif; no emoji or
   generic icon packs as icons.

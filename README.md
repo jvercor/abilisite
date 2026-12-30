@@ -111,6 +111,7 @@ git pull origin main
 │       ├── brand/                ← motif SVGs, patterns, textures, reference images
 │       ├── services/             ← one image per service or product
 │       ├── gallery/              ← gallery photos if the site has a gallery
+│       ├── favicon/              ← browser tab icon
 │       └── team/                 ← team member photos for the About page
 │
 └── skills/                       ← Claude-specific enhancement (optional)
@@ -138,7 +139,19 @@ them. As a general rule:
 | Brand motif, pattern, texture, or reference images | `assets/images/brand/` |
 | Service or product photos | `assets/images/services/` |
 | Gallery photos | `assets/images/gallery/` |
-| Team member photos | `assets/images/team/` |
+| Team member and About photos | `assets/images/team/` |
+| Favicon | `assets/images/favicon/` |
+
+### What works best
+
+| Image | What works best |
+|---|---|
+| Hero | Horizontal, 2000 × 1333 px or larger, with space around the subject |
+| About | Vertical or square, 1000 × 1250 px or larger, with the whole head in the photo |
+| Service | Horizontal, 1200 × 900 px or larger, showing the work or the result |
+| Team | Square, 800 × 800 px or larger, face near the center, similar photos for everyone |
+| Gallery | Any shape, 1200 px or more on the long side |
+| Logo | SVG, or PNG with a transparent background, 512 px or more on the long side |
 
 **Important:** the building agent references image paths exactly as recorded
 in `website-brief.md`. Make sure filenames match exactly — including the
